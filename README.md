@@ -1,36 +1,33 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🐫 Qafila (قافلة)
+> **The Modern Learning Journey Platform.** > Sebuah platform ujian dan modul belajar terintegrasi untuk siswa SMP/SMA dengan performa tinggi.
 
-## Getting Started
+[![Built with Bun](https://img.shields.io/badge/Runtime-Bun-black?style=flat-square&logo=bun)](https://bun.sh)
+[![Package Manager](https://img.shields.io/badge/Manager-pnpm-orange?style=flat-square&logo=pnpm)](https://pnpm.io)
+[![Target](https://img.shields.io/badge/Focus-K12_Education-blue?style=flat-square)](#)
 
-First, run the development server:
+---
 
+## 🚀 Filosofi
+**Qafila** (dari bahasa Arab: *Kafilah*) melambangkan perjalanan ilmu yang terarah. Kami menggabungkan kedalaman materi (Modul) dengan ketajaman evaluasi (Ujian) dalam satu ekosistem digital yang cepat dan efisien.
+
+## 🛠 Tech Stack
+Untuk performa maksimal dan pengalaman developer yang "level up", platform ini dibangun menggunakan:
+* **Runtime:** [Bun](https://bun.sh) (Fast all-in-one JavaScript runtime)
+* **Package Manager:** [pnpm](https://pnpm.io) (Efficient & Fast disk usage)
+* **Backend/API:** *[Tentukan Framework Kamu, misal: Elysia / Hono]*
+* **Database:** *[Tentukan DB Kamu, misal: PostgreSQL / Turso]*
+
+## 📦 Fitur Utama
+- **Quest Module:** Materi belajar interaktif berbasis alur perjalanan (Journey).
+- **Q-Exam Engine:** Sistem ujian real-time dengan validasi instan.
+- **Sync Progress:** Sinkronisasi capaian belajar antar perangkat.
+- **Leaderboard:** Fitur gamifikasi untuk meningkatkan *grit* siswa.
+
+## ⚙️ Persiapan Pengembangan
+
+Pastikan kamu sudah menginstal **Bun** di mesin lokalmu.
+
+### 1. Kloning Repositori
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+git clone [https://github.com/username/qafila.git](https://github.com/username/qafila.git)
+cd qafila
